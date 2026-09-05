@@ -2,7 +2,7 @@
 
 <!-- ![1](https://user-images.githubusercontent.com/82829377/220737623-9b0d7e89-857a-41ec-a670-4499fda13a3d.png) -->
 
-![1](https://github.com/outbirhamza/outbirhamza/blob/main/outbir%20hamza%20developer.png)
+<!-- (https://github.com/outbirhamza/outbirhamza/blob/main/outbir%20hamza%20developer.png) -->
 
 I am a young and passionate developer with a strong background in a wide range of technologies. My main focus revolves around Java and Spring, where I have deepened my knowledge in web and application development.
 
